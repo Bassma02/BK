@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541223486180",
+    "project_id": "fitai-ff8d5",
+    "storage_bucket": "fitai-ff8d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541223486180:android:4905ea3aefdf03352b62f1",
+        "android_client_info": {
+          "package_name": "com.example.bodyfit_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnd9_4uF94IeDPdzldetEmYezTCtnq8Nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
