@@ -1,0 +1,2 @@
+"""BodyFit AI Backend Application"""
+

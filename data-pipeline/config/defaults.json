@@ -1,0 +1,16 @@
+{
+  "impact": "low",
+  "movement_pattern": "unknown",
+  "type": "strength",
+  "goal_tags": ["general_fitness"],
+  "level_min": "beginner",
+  "level_max": "advanced",
+  "joint_load": { "knee": "low", "back": "low", "shoulder": "low" },
+  "contraindications": { "knee": false, "back": false, "shoulder": false },
+  "intensity_templates": {
+    "strength": { "rep_ranges": [3, 6], "rest_seconds": [120, 180], "rpe": [7, 9] },
+    "hypertrophy": { "rep_ranges": [8, 12], "rest_seconds": [60, 90], "rpe": [7, 9] },
+    "endurance": { "rep_ranges": [12, 20], "rest_seconds": [30, 60], "rpe": [6, 8] },
+    "cardio": { "rep_ranges": [0, 0], "rest_seconds": [0, 0], "rpe": [6, 9] }
+  }
+}

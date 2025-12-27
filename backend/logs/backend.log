@@ -1,0 +1,752 @@
+2025-12-26 01:30:38,884 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:30:51,598 - app.main - INFO - GET / - 200 - 0.000s
+2025-12-26 01:30:52,182 - app.main - INFO - GET / - 200 - 0.001s
+2025-12-26 01:30:52,536 - app.main - INFO - GET / - 200 - 0.001s
+2025-12-26 01:30:59,164 - app.main - INFO - GET / - 200 - 0.002s
+2025-12-26 01:30:59,254 - app.main - INFO - GET /favicon.ico - 404 - 0.002s
+2025-12-26 01:32:51,466 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-26 01:32:51,870 - app.main - INFO - GET /openapi.json - 200 - 0.005s
+2025-12-26 01:33:34,316 - app.main - INFO - GET /api/v1/health - 200 - 0.000s
+2025-12-26 01:33:38,502 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-26 01:33:38,688 - app.main - INFO - GET /openapi.json - 200 - 0.001s
+2025-12-26 01:39:51,634 - app.main - INFO - GET /docs - 200 - 0.002s
+2025-12-26 01:42:16,746 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:42:16,770 - app.main - INFO - GET /openapi.json - 200 - 0.004s
+2025-12-26 01:42:16,773 - app.utils.file_handler - INFO - Image sauvegardée: uploads\37f62af5-cc55-47db-a9ec-793f7b728721.jpg
+2025-12-26 01:42:16,795 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 01:42:16,795 - app.services.analysis_service - ERROR - Erreur lors de l'analyse: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\analysis_service.py", line 107, in analyze_image
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 26, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:42:16,798 - app.utils.file_handler - INFO - Fichier supprimé: uploads\37f62af5-cc55-47db-a9ec-793f7b728721.jpg
+2025-12-26 01:42:16,798 - app.api.v1.analysis - WARNING - Erreur analyse: Erreur lors de l'analyse de l'image: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:42:16,798 - app.main - INFO - POST /api/v1/analysis/analyze - 400 - 0.033s
+2025-12-26 01:44:13,625 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:44:14,627 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:44:47,865 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:44:48,929 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:44:56,291 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:45:03,484 - app.main - INFO - GET /docs - 200 - 0.008s
+2025-12-26 01:45:03,610 - app.main - INFO - GET /openapi.json - 200 - 0.012s
+2025-12-26 01:45:24,298 - app.utils.file_handler - INFO - Image sauvegardée: uploads\009aedef-9f3c-48e3-b4cb-113dfc0adbb9.jpg
+2025-12-26 01:45:24,896 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 01:45:24,906 - app.services.analysis_service - ERROR - Erreur lors de l'analyse: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\analysis_service.py", line 106, in analyze_image
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:45:24,912 - app.utils.file_handler - INFO - Fichier supprimé: uploads\009aedef-9f3c-48e3-b4cb-113dfc0adbb9.jpg
+2025-12-26 01:45:24,913 - app.api.v1.analysis - WARNING - Erreur analyse: Erreur lors de l'analyse de l'image: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:45:24,915 - app.main - INFO - POST /api/v1/analysis/analyze - 400 - 0.633s
+2025-12-26 01:49:28,231 - app.utils.file_handler - INFO - Image sauvegardée: uploads\8f159064-e6cd-4b5b-821d-c4d37c967b8f.jpg
+2025-12-26 01:49:28,315 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 01:49:28,315 - app.services.analysis_service - ERROR - Erreur lors de l'analyse: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\analysis_service.py", line 106, in analyze_image
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:49:28,315 - app.utils.file_handler - INFO - Fichier supprimé: uploads\8f159064-e6cd-4b5b-821d-c4d37c967b8f.jpg
+2025-12-26 01:49:28,315 - app.api.v1.analysis - WARNING - Erreur analyse: Erreur lors de l'analyse de l'image: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:49:28,315 - app.main - INFO - POST /api/v1/analysis/analyze - 400 - 0.102s
+2025-12-26 01:49:31,141 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:50:23,248 - app.api.v1.analysis - INFO - Début analyse - height_cm: 175.0, enable_guidance: True
+2025-12-26 01:50:23,256 - app.utils.file_handler - INFO - Image sauvegardée: uploads\d3cf40bf-a0f6-4f22-9ab1-23ad8188c147.jpg
+2025-12-26 01:50:23,821 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 01:50:23,821 - app.services.analysis_service - ERROR - Erreur lors de l'analyse: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\analysis_service.py", line 106, in analyze_image
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:50:23,831 - app.utils.file_handler - INFO - Fichier supprimé: uploads\d3cf40bf-a0f6-4f22-9ab1-23ad8188c147.jpg
+2025-12-26 01:50:23,832 - app.api.v1.analysis - WARNING - Erreur analyse: Erreur lors de l'analyse de l'image: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:50:23,833 - app.main - INFO - POST /api/v1/analysis/analyze - 400 - 0.591s
+2025-12-26 01:54:20,465 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:54:51,968 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:55:05,981 - app.main - INFO - GET /docs - 200 - 0.002s
+2025-12-26 01:55:06,089 - app.main - INFO - GET /openapi.json - 200 - 0.013s
+2025-12-26 01:56:33,954 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:56:34,849 - app.core.logging - INFO - Logging configuré
+2025-12-26 01:56:41,545 - app.main - INFO - GET / - 200 - 0.004s
+2025-12-26 01:56:41,619 - app.main - INFO - GET /favicon.ico - 404 - 0.000s
+2025-12-26 01:56:49,498 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-26 01:56:49,729 - app.main - INFO - GET /openapi.json - 200 - 0.032s
+2025-12-26 01:58:36,078 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: weight_loss
+2025-12-26 01:58:36,085 - app.utils.file_handler - INFO - Image sauvegardée: uploads\49a0d905-c82d-4ca1-833b-7b87ccc8f45e.jpg
+2025-12-26 01:58:36,595 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 01:58:36,596 - app.services.analysis_service - ERROR - Erreur lors de l'analyse: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\analysis_service.py", line 107, in analyze_image
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:58:36,600 - app.utils.file_handler - INFO - Fichier supprimé: uploads\49a0d905-c82d-4ca1-833b-7b87ccc8f45e.jpg
+2025-12-26 01:58:36,600 - app.api.v1.analysis - WARNING - Erreur analyse: Erreur lors de l'analyse de l'image: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 01:58:36,603 - app.main - INFO - POST /api/v1/analysis - 400 - 0.530s
+2025-12-26 02:06:35,347 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:06:36,314 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:07:02,032 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:07:20,057 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-26 02:07:20,153 - app.main - INFO - GET /openapi.json - 200 - 0.016s
+2025-12-26 02:07:45,252 - app.utils.file_handler - INFO - Image sauvegardée: uploads\b5935e69-a6d9-437d-b650-47a4bdda2b72.png
+2025-12-26 02:07:45,734 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:07:45,735 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 76, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:07:45,738 - app.utils.file_handler - INFO - Fichier supprimé: uploads\b5935e69-a6d9-437d-b650-47a4bdda2b72.png
+2025-12-26 02:07:45,739 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.513s
+2025-12-26 02:08:41,938 - app.main - INFO - POST /api/v1/analysis/validate-photo - 400 - 0.004s
+2025-12-26 02:12:02,080 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:12:02,937 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:12:39,138 - app.utils.file_handler - INFO - Image sauvegardée: uploads\30666987-67b4-4d52-be99-2e608394c7e1.jpg
+2025-12-26 02:12:39,490 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:12:39,490 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:12:39,492 - app.utils.file_handler - INFO - Fichier supprimé: uploads\30666987-67b4-4d52-be99-2e608394c7e1.jpg
+2025-12-26 02:12:39,492 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.361s
+2025-12-26 02:13:06,696 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-26 02:13:06,840 - app.main - INFO - GET /openapi.json - 200 - 0.022s
+2025-12-26 02:13:21,860 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:13:36,629 - app.utils.file_handler - INFO - Image sauvegardée: uploads\b3b93475-0847-441e-89b9-0faea37d4d59.png
+2025-12-26 02:13:37,276 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:13:37,277 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:13:37,283 - app.utils.file_handler - INFO - Fichier supprimé: uploads\b3b93475-0847-441e-89b9-0faea37d4d59.png
+2025-12-26 02:13:37,286 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.694s
+2025-12-26 02:14:42,281 - app.utils.file_handler - INFO - Image sauvegardée: uploads\2008f230-b394-4f73-a243-cde152f7b46f.jpg
+2025-12-26 02:14:42,323 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:14:42,324 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:14:42,334 - app.utils.file_handler - INFO - Fichier supprimé: uploads\2008f230-b394-4f73-a243-cde152f7b46f.jpg
+2025-12-26 02:14:42,335 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.062s
+2025-12-26 02:14:43,567 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:14:44,700 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:16:32,926 - app.utils.file_handler - INFO - Image sauvegardée: uploads\d9992f41-898f-4df0-9ffa-9dbeef0e57a2.png
+2025-12-26 02:16:33,304 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:16:33,320 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:16:33,325 - app.utils.file_handler - INFO - Fichier supprimé: uploads\d9992f41-898f-4df0-9ffa-9dbeef0e57a2.png
+2025-12-26 02:16:33,326 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.421s
+2025-12-26 02:16:34,528 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:16:35,339 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:17:36,162 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:17:41,112 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:18:01,054 - app.utils.file_handler - INFO - Image sauvegardée: uploads\368239d1-339c-4474-b306-3c35e9d16fb9.png
+2025-12-26 02:18:01,385 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:18:01,386 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:18:01,387 - app.utils.file_handler - INFO - Fichier supprimé: uploads\368239d1-339c-4474-b306-3c35e9d16fb9.png
+2025-12-26 02:18:01,387 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.353s
+2025-12-26 02:19:22,952 - app.utils.file_handler - INFO - Image sauvegardée: uploads\12452601-a110-42ab-ba1e-b9a2e4ef41c7.png
+2025-12-26 02:19:23,001 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:19:23,001 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 81, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:19:23,003 - app.utils.file_handler - INFO - Fichier supprimé: uploads\12452601-a110-42ab-ba1e-b9a2e4ef41c7.png
+2025-12-26 02:19:23,003 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.066s
+2025-12-26 02:19:24,273 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:19:25,316 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:22:24,934 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:22:25,719 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:22:38,951 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:22:44,680 - app.main - INFO - GET / - 200 - 0.001s
+2025-12-26 02:22:52,410 - app.main - INFO - GET /docs - 200 - 0.000s
+2025-12-26 02:22:52,498 - app.main - INFO - GET /openapi.json - 200 - 0.015s
+2025-12-26 02:24:43,550 - app.utils.file_handler - INFO - Image sauvegardée: uploads\2e07575d-6142-4c50-a291-1aaa5bbfebb4.png
+2025-12-26 02:24:43,905 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:24:43,905 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 82, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:24:43,906 - app.utils.file_handler - INFO - Fichier supprimé: uploads\2e07575d-6142-4c50-a291-1aaa5bbfebb4.png
+2025-12-26 02:24:43,908 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.379s
+2025-12-26 02:24:45,236 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:24:45,954 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:25:37,845 - app.utils.file_handler - INFO - Image sauvegardée: uploads\000a5241-f06d-4007-ba46-c486f93a8a46.png
+2025-12-26 02:25:38,340 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:25:38,342 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 82, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:25:38,344 - app.utils.file_handler - INFO - Fichier supprimé: uploads\000a5241-f06d-4007-ba46-c486f93a8a46.png
+2025-12-26 02:25:38,345 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.529s
+2025-12-26 02:27:40,294 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:29:57,898 - app.utils.file_handler - INFO - Image sauvegardée: uploads\604137fd-5ea6-49d1-bd66-326c201e4381.png
+2025-12-26 02:29:58,292 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 02:29:58,292 - app.api.v1.analysis - ERROR - Erreur lors de la validation: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\analysis.py", line 79, in validate_photo_endpoint
+    validation_result = validate_photo(temp_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\services\pose_validation.py", line 82, in validate_photo
+    pose = get_mediapipe_pose()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\utils\mediapipe_loader.py", line 27, in get_mediapipe_pose
+    _pose_instance = mp.solutions.pose.Pose(
+                     ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2025-12-26 02:29:58,294 - app.utils.file_handler - INFO - Fichier supprimé: uploads\604137fd-5ea6-49d1-bd66-326c201e4381.png
+2025-12-26 02:29:58,295 - app.main - INFO - POST /api/v1/analysis/validate-photo - 500 - 0.416s
+2025-12-26 02:34:59,501 - app.core.logging - INFO - Logging configuré
+2025-12-26 02:35:00,858 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:12:34,682 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:12:59,734 - app.utils.file_handler - INFO - Image sauvegardée: uploads\43ad8b91-8222-4eda-a547-e3ebf6ddc500.png
+2025-12-26 03:13:00,948 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 03:13:09,243 - app.utils.mediapipe_loader - INFO - MediaPipe Pose initialisé
+2025-12-26 03:13:09,552 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-26 03:13:09,556 - app.utils.file_handler - INFO - Fichier supprimé: uploads\43ad8b91-8222-4eda-a547-e3ebf6ddc500.png
+2025-12-26 03:13:09,558 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 9.842s
+2025-12-26 03:13:11,618 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: weight_loss
+2025-12-26 03:13:11,622 - app.utils.file_handler - INFO - Image sauvegardée: uploads\931f58e3-9e93-4623-ad6b-2c1668eb3d5e.png
+2025-12-26 03:13:11,732 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-26 03:13:11,734 - app.utils.file_handler - INFO - Image sauvegardée: uploads\6945cebc-b441-4f60-8c0c-ec153daa8c03.jpg
+2025-12-26 03:13:11,870 - app.services.analysis_service - INFO - Analyse réussie: morphology=V, confidence=high
+2025-12-26 03:13:11,871 - app.utils.file_handler - INFO - Fichier supprimé: uploads\6945cebc-b441-4f60-8c0c-ec153daa8c03.jpg
+2025-12-26 03:13:11,872 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-26 03:13:11,872 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-26 03:13:11,872 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-26 03:13:11,873 - app.utils.file_handler - INFO - Fichier supprimé: uploads\931f58e3-9e93-4623-ad6b-2c1668eb3d5e.png
+2025-12-26 03:13:11,873 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 0.266s
+2025-12-26 03:17:34,034 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:17:34,767 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:17:35,896 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:22:15,865 - app.main - INFO - GET /docs - 200 - 0.000s
+2025-12-26 03:22:18,572 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:22:18,673 - app.main - INFO - GET /openapi.json - 200 - 0.020s
+2025-12-26 03:24:51,021 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:24:51,932 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:24:52,951 - app.core.logging - INFO - Logging configuré
+2025-12-26 03:26:01,362 - app.main - INFO - GET /api/v1/health - 200 - 0.001s
+2025-12-26 03:26:03,455 - app.utils.file_handler - INFO - Image sauvegardée: uploads\2034ac47-2031-4c53-844f-b14d3ce001f5.png
+2025-12-26 03:26:04,825 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-26 03:26:04,837 - app.utils.mediapipe_loader - INFO - MediaPipe Pose initialisé
+2025-12-26 03:26:05,075 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-26 03:26:05,075 - app.utils.file_handler - INFO - Fichier supprimé: uploads\2034ac47-2031-4c53-844f-b14d3ce001f5.png
+2025-12-26 03:26:05,075 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 1.640s
+2025-12-26 03:26:07,135 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: weight_loss
+2025-12-26 03:26:07,140 - app.utils.file_handler - INFO - Image sauvegardée: uploads\c836d1c0-2634-4319-8db5-27b8c72b1be0.png
+2025-12-26 03:26:07,304 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-26 03:26:07,306 - app.utils.file_handler - INFO - Image sauvegardée: uploads\9a3b2895-738e-4a1d-b875-0d0c8186d7f4.jpg
+2025-12-26 03:26:07,480 - app.services.analysis_service - INFO - Analyse réussie: morphology=V, confidence=high
+2025-12-26 03:26:07,482 - app.utils.file_handler - INFO - Fichier supprimé: uploads\9a3b2895-738e-4a1d-b875-0d0c8186d7f4.jpg
+2025-12-26 03:26:07,483 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-26 03:26:07,483 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-26 03:26:07,483 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-26 03:26:07,485 - app.utils.file_handler - INFO - Fichier supprimé: uploads\c836d1c0-2634-4319-8db5-27b8c72b1be0.png
+2025-12-26 03:26:07,487 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 0.369s
+2025-12-26 03:26:09,557 - app.services.exercise_service - INFO - Chargé 219 exercices depuis C:\Users\lafif\Downloads\bodyfit_ai_new\data-pipeline\data\enriched\exercises.json
+2025-12-26 03:26:09,559 - app.main - INFO - GET /api/v1/exercises - 200 - 0.010s
+2025-12-26 03:26:11,587 - app.main - INFO - GET /api/v1/exercises - 200 - 0.002s
+2025-12-26 03:26:13,652 - app.main - INFO - GET /api/v1/exercises/exdb_0001 - 200 - 0.002s
+2025-12-26 04:26:29,044 - app.core.logging - INFO - Logging configuré
+2025-12-26 04:27:56,737 - app.core.logging - INFO - Logging configuré
+2025-12-26 04:27:57,787 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:06:11,842 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:06:17,346 - app.main - INFO - GET / - 200 - 0.004s
+2025-12-27 14:06:17,486 - app.main - INFO - GET /favicon.ico - 404 - 0.001s
+2025-12-27 14:06:27,781 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-27 14:06:27,928 - app.main - INFO - GET /openapi.json - 200 - 0.025s
+2025-12-27 14:14:22,426 - app.main - WARNING - Validation error on /api/v1/analysis/analyze: [{'type': 'literal_error', 'loc': ('body', 'goal'), 'msg': "Input should be 'weight_loss', 'muscle_gain', 'maintenance' or 'endurance'", 'input': 'weight loss', 'ctx': {'expected': "'weight_loss', 'muscle_gain', 'maintenance' or 'endurance'"}, 'url': 'https://errors.pydantic.dev/2.5/v/literal_error'}]
+2025-12-27 14:14:22,426 - app.main - ERROR - Unexpected error on /api/v1/analysis/analyze: Object of type FormData is not JSON serializable
+  + Exception Group Traceback (most recent call last):
+  |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+  |     yield
+  |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 190, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    |     with collapse_excgroups():
+    |   File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 158, in __exit__
+    |     self.gen.throw(typ, value, traceback)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_utils.py", line 91, in collapse_excgroups
+    |     raise exc
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\main.py", line 40, in log_requests
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    |     raise app_exc
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\cors.py", line 91, in __call__
+    |     await self.simple_response(scope, receive, send, request_headers=headers)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\cors.py", line 146, in simple_response
+    |     await self.app(scope, receive, send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 762, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 782, in app
+    |     await route.handle(scope, receive, send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 297, in handle
+    |     await self.app(scope, receive, send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 77, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_exception_handler.py", line 75, in wrapped_app
+    |     response = await handler(conn, exc)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\main.py", line 54, in validation_exception_handler
+    |     return JSONResponse(
+    |            ^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\responses.py", line 180, in __init__
+    |     super().__init__(content, status_code, headers, media_type, background)
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\responses.py", line 39, in __init__
+    |     self.body = self.render(content)
+    |                 ^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\responses.py", line 183, in render
+    |     return json.dumps(
+    |            ^^^^^^^^^^^
+    |   File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 238, in dumps
+    |     **kw).encode(obj)
+    |           ^^^^^^^^^^^
+    |   File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\encoder.py", line 200, in encode
+    |     chunks = self.iterencode(o, _one_shot=True)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\encoder.py", line 258, in iterencode
+    |     return _iterencode(o, 0)
+    |            ^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\encoder.py", line 180, in default
+    |     raise TypeError(f'Object of type {o.__class__.__name__} '
+    | TypeError: Object of type FormData is not JSON serializable
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_utils.py", line 91, in collapse_excgroups
+    raise exc
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\main.py", line 40, in log_requests
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\cors.py", line 146, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 762, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 782, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\_exception_handler.py", line 75, in wrapped_app
+    response = await handler(conn, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\main.py", line 54, in validation_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\responses.py", line 180, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\responses.py", line 39, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\venv311\Lib\site-packages\starlette\responses.py", line 183, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lafif\AppData\Local\Programs\Python\Python311\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type FormData is not JSON serializable
+2025-12-27 14:18:14,763 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:21:24,303 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:28:40,747 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:29:16,687 - app.main - INFO - GET /api/v1/health - 200 - 0.001s
+2025-12-27 14:29:17,804 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:29:19,027 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:29:20,383 - app.ml.morphology_loader - INFO - Loaded morphology model: 6 features, 5 classes
+2025-12-27 14:29:20,383 - app.ml.morphology_loader - INFO - MorphologyPredictor loaded successfully (cached)
+2025-12-27 14:29:20,383 - app.main - INFO - GET /api/v1/morphology/health - 200 - 1.326s
+2025-12-27 14:29:22,458 - app.main - INFO - GET /docs - 200 - 0.001s
+2025-12-27 14:29:55,484 - app.main - INFO - GET /openapi.json - 200 - 0.026s
+2025-12-27 14:29:56,544 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:29:57,323 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:30:42,755 - app.main - INFO - GET /openapi.json - 200 - 0.022s
+2025-12-27 14:30:43,674 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:32:38,446 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:34:40,717 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:34:41,647 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:38:50,025 - app.core.logging - INFO - Logging configuré
+2025-12-27 14:38:51,069 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:34:36,408 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:34:37,578 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:37:54,390 - app.main - INFO - GET /api/v1/recommendations - 404 - 0.001s
+2025-12-27 15:37:55,817 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:37:57,053 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:37:57,094 - app.services.exercise_service - INFO - Chargé 219 exercices depuis C:\Users\lafif\Downloads\bodyfit_ai_new\data-pipeline\data\enriched\exercises.json
+2025-12-27 15:37:57,097 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.008s
+2025-12-27 15:37:59,185 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.010s
+2025-12-27 15:38:01,287 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.009s
+2025-12-27 15:38:03,351 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.005s
+2025-12-27 15:38:05,418 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.003s
+2025-12-27 15:38:28,640 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:38:28,874 - app.core.logging - INFO - Logging configuré
+2025-12-27 15:43:30,708 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:26:59,482 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:29:03,194 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:29:04,358 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:31:02,554 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:31:43,159 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:36:03,999 - app.core.logging - INFO - Logging configuré
+2025-12-27 17:46:05,517 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:12:25,851 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:13:44,784 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:13:45,973 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:18:47,047 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:35:44,930 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:36:00,449 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:36:01,758 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:38:48,951 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:38:50,407 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:38:57,165 - app.core.logging - INFO - Logging configuré
+2025-12-27 18:43:52,808 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:11:28,274 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:15:38,901 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:27:25,665 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:28:06,931 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:29:15,107 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:29:53,855 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:47:45,352 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:47:57,891 - app.main - INFO - GET / - 200 - 0.003s
+2025-12-27 20:48:25,851 - app.main - INFO - GET /api/v1/health - 200 - 0.000s
+2025-12-27 20:48:41,719 - app.utils.file_handler - INFO - Image sauvegardée: uploads\4ea6e2fa-befe-40a7-a081-29f85e030b49.png
+2025-12-27 20:48:44,048 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-27 20:48:44,131 - app.utils.mediapipe_loader - INFO - MediaPipe Pose initialisé
+2025-12-27 20:48:44,948 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-27 20:48:44,948 - app.utils.file_handler - INFO - Fichier supprimé: uploads\4ea6e2fa-befe-40a7-a081-29f85e030b49.png
+2025-12-27 20:48:44,948 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 3.256s
+2025-12-27 20:48:48,980 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: None
+2025-12-27 20:48:48,989 - app.utils.file_handler - INFO - Image sauvegardée: uploads\d2e156e3-b29b-40da-9c78-11462c2d1594.png
+2025-12-27 20:48:49,354 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 20:48:49,358 - app.utils.file_handler - INFO - Image sauvegardée: uploads\fa241e11-1cd1-4bd9-bc96-9d721a21cb03.jpg
+2025-12-27 20:48:52,586 - app.ml.morphology_loader - INFO - Loaded morphology model: 6 features, 5 classes
+2025-12-27 20:48:52,586 - app.ml.morphology_loader - INFO - MorphologyPredictor loaded successfully (cached)
+2025-12-27 20:48:52,950 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=361.2ms, total=3245.0ms
+2025-12-27 20:48:52,955 - app.utils.file_handler - INFO - Fichier supprimé: uploads\fa241e11-1cd1-4bd9-bc96-9d721a21cb03.jpg
+2025-12-27 20:48:52,955 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 20:48:52,955 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 20:48:52,955 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 20:48:52,971 - app.utils.file_handler - INFO - Fichier supprimé: uploads\d2e156e3-b29b-40da-9c78-11462c2d1594.png
+2025-12-27 20:48:52,971 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 4.007s
+2025-12-27 20:49:19,962 - app.utils.file_handler - INFO - Image sauvegardée: uploads\f3a15fd5-3c2f-435b-bf74-723610a196f2.png
+2025-12-27 20:49:20,326 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-27 20:49:20,326 - app.utils.file_handler - INFO - Fichier supprimé: uploads\f3a15fd5-3c2f-435b-bf74-723610a196f2.png
+2025-12-27 20:49:20,332 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 0.395s
+2025-12-27 20:49:21,646 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: None
+2025-12-27 20:49:21,646 - app.utils.file_handler - INFO - Image sauvegardée: uploads\920fd2ed-9e27-4e80-ba8e-b32857c175f5.png
+2025-12-27 20:49:22,012 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 20:49:22,012 - app.utils.file_handler - INFO - Image sauvegardée: uploads\cf61b98e-7b06-43bc-a6b5-f3540df6c779.jpg
+2025-12-27 20:49:22,611 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=225.1ms, total=225.1ms
+2025-12-27 20:49:22,614 - app.utils.file_handler - INFO - Fichier supprimé: uploads\cf61b98e-7b06-43bc-a6b5-f3540df6c779.jpg
+2025-12-27 20:49:22,614 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 20:49:22,614 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 20:49:22,614 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 20:49:22,622 - app.utils.file_handler - INFO - Fichier supprimé: uploads\920fd2ed-9e27-4e80-ba8e-b32857c175f5.png
+2025-12-27 20:49:22,622 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 0.999s
+2025-12-27 20:49:25,633 - app.main - INFO - GET /api/v1/health - 200 - 0.000s
+2025-12-27 20:49:31,544 - app.utils.file_handler - INFO - Image sauvegardée: uploads\6f988426-4686-4ca6-aa12-9a1de24eb404.jpg
+2025-12-27 20:49:31,884 - app.api.v1.analysis - INFO - Validation photo - status: invalid_photo, reasons: ['pose_not_centered']
+2025-12-27 20:49:31,884 - app.utils.file_handler - INFO - Fichier supprimé: uploads\6f988426-4686-4ca6-aa12-9a1de24eb404.jpg
+2025-12-27 20:49:31,884 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 0.348s
+2025-12-27 20:49:33,607 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: None
+2025-12-27 20:49:33,611 - app.utils.file_handler - INFO - Image sauvegardée: uploads\d8ad9f11-ac91-49bc-9e1a-337494aaac4b.jpg
+2025-12-27 20:49:33,948 - app.api.v1.analysis - WARNING - Photo invalide - reasons: ['pose_not_centered']
+2025-12-27 20:49:33,948 - app.utils.file_handler - INFO - Fichier supprimé: uploads\d8ad9f11-ac91-49bc-9e1a-337494aaac4b.jpg
+2025-12-27 20:49:33,948 - app.main - INFO - POST /api/v1/analysis/analyze - 400 - 0.352s
+2025-12-27 20:49:35,332 - app.main - INFO - GET /api/v1/health - 200 - 0.000s
+2025-12-27 20:52:46,179 - app.core.logging - INFO - Logging configuré
+2025-12-27 20:53:56,472 - app.utils.file_handler - INFO - Image sauvegardée: uploads\d7b67818-fea0-4a92-a101-5e5c0d964c08.png
+2025-12-27 20:53:58,424 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-27 20:53:58,473 - app.utils.mediapipe_loader - INFO - MediaPipe Pose initialisé
+2025-12-27 20:53:59,208 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-27 20:53:59,215 - app.utils.file_handler - INFO - Fichier supprimé: uploads\d7b67818-fea0-4a92-a101-5e5c0d964c08.png
+2025-12-27 20:53:59,217 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 2.776s
+2025-12-27 20:54:14,053 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: None
+2025-12-27 20:54:14,057 - app.utils.file_handler - INFO - Image sauvegardée: uploads\c17c38b7-1d11-4160-9d05-1217330e155a.png
+2025-12-27 20:54:14,428 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 20:54:14,428 - app.utils.file_handler - INFO - Image sauvegardée: uploads\2d278df7-bbdf-44b6-aab0-276efb58a684.jpg
+2025-12-27 20:54:17,961 - app.ml.morphology_loader - INFO - Loaded morphology model: 6 features, 5 classes
+2025-12-27 20:54:17,961 - app.ml.morphology_loader - INFO - MorphologyPredictor loaded successfully (cached)
+2025-12-27 20:54:18,336 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=375.3ms, total=3531.1ms
+2025-12-27 20:54:18,346 - app.utils.file_handler - INFO - Fichier supprimé: uploads\2d278df7-bbdf-44b6-aab0-276efb58a684.jpg
+2025-12-27 20:54:18,362 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 20:54:18,362 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 20:54:18,362 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 20:54:18,374 - app.utils.file_handler - INFO - Fichier supprimé: uploads\c17c38b7-1d11-4160-9d05-1217330e155a.png
+2025-12-27 20:54:18,379 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 4.361s
+2025-12-27 20:54:35,451 - app.main - INFO - GET /api/v1/health - 200 - 0.002s
+2025-12-27 21:05:45,567 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: muscle_gain
+2025-12-27 21:05:45,574 - app.utils.file_handler - INFO - Image sauvegardée: uploads\0dc7df33-b6a2-4124-90a4-6de4139eb717.png
+2025-12-27 21:05:45,975 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 21:05:45,979 - app.utils.file_handler - INFO - Image sauvegardée: uploads\88931cc0-fca8-44b0-8000-7fcf3d9aee02.jpg
+2025-12-27 21:05:46,510 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=121.4ms, total=121.4ms
+2025-12-27 21:05:46,516 - app.utils.file_handler - INFO - Fichier supprimé: uploads\88931cc0-fca8-44b0-8000-7fcf3d9aee02.jpg
+2025-12-27 21:05:46,519 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 21:05:46,520 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 21:05:46,521 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 21:05:46,525 - app.utils.file_handler - INFO - Fichier supprimé: uploads\0dc7df33-b6a2-4124-90a4-6de4139eb717.png
+2025-12-27 21:05:46,527 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 0.977s
+2025-12-27 21:06:11,357 - app.main - INFO - GET /api/v1/health - 200 - 0.000s
+2025-12-27 21:27:23,874 - app.utils.file_handler - INFO - Image sauvegardée: uploads\e670b971-f351-4295-b8b4-2d082d50fad6.png
+2025-12-27 21:27:24,240 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-27 21:27:24,243 - app.utils.file_handler - INFO - Fichier supprimé: uploads\e670b971-f351-4295-b8b4-2d082d50fad6.png
+2025-12-27 21:27:24,243 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 0.386s
+2025-12-27 21:27:43,975 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: muscle_gain
+2025-12-27 21:27:43,975 - app.utils.file_handler - INFO - Image sauvegardée: uploads\2efb4254-6261-4ce3-b530-1eba9f6f82ef.png
+2025-12-27 21:27:44,347 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 21:27:44,350 - app.utils.file_handler - INFO - Image sauvegardée: uploads\018e7124-a6c5-4d00-930f-6fa1ecc5423b.jpg
+2025-12-27 21:27:44,743 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=105.7ms, total=105.7ms
+2025-12-27 21:27:44,750 - app.utils.file_handler - INFO - Fichier supprimé: uploads\018e7124-a6c5-4d00-930f-6fa1ecc5423b.jpg
+2025-12-27 21:27:44,750 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 21:27:44,750 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 21:27:44,750 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 21:27:44,750 - app.utils.file_handler - INFO - Fichier supprimé: uploads\2efb4254-6261-4ce3-b530-1eba9f6f82ef.png
+2025-12-27 21:27:44,766 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 0.789s
+2025-12-27 21:28:34,789 - app.services.exercise_service - INFO - Chargé 219 exercices depuis C:\Users\lafif\Downloads\bodyfit_ai_new\data-pipeline\data\enriched\exercises.json
+2025-12-27 21:28:34,789 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.000s
+2025-12-27 21:29:24,139 - app.main - INFO - OPTIONS /api/v1/programs/generate - 200 - 0.000s
+2025-12-27 21:29:24,139 - app.api.v1.programs - INFO - Computing strategy for: goal=muscle_gain, level=beginner, morphology=V
+2025-12-27 21:29:24,139 - app.services.strategy_service - INFO - Strategy computed: strength, intensity=moderate, impact=high, focus=0.0% cardio
+2025-12-27 21:29:24,139 - app.api.v1.programs - INFO - Strategy computed: strength, intensity=moderate, impact=high
+2025-12-27 21:29:24,139 - app.api.v1.programs - INFO - Generating weekly program...
+2025-12-27 21:29:24,154 - app.services.program_service - INFO - Filtered 83 exercises from 219 (equipment, injuries, impact, level)
+2025-12-27 21:29:24,156 - app.services.program_service - INFO - Generated program: 3 sessions/week, 9 unique exercises, 40min/session
+2025-12-27 21:29:24,156 - app.api.v1.programs - INFO - Program generated: 3 sessions, 9 unique exercises
+2025-12-27 21:29:24,156 - app.api.v1.programs - ERROR - Error generating program: name 'save' is not defined
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\programs.py", line 91, in generate_program
+    if save and profile_id:
+       ^^^^
+NameError: name 'save' is not defined
+2025-12-27 21:29:24,168 - app.main - INFO - POST /api/v1/programs/generate - 500 - 0.029s
+2025-12-27 21:29:31,758 - app.api.v1.programs - INFO - Computing strategy for: goal=muscle_gain, level=beginner, morphology=V
+2025-12-27 21:29:31,758 - app.services.strategy_service - INFO - Strategy computed: strength, intensity=moderate, impact=high, focus=0.0% cardio
+2025-12-27 21:29:31,758 - app.api.v1.programs - INFO - Strategy computed: strength, intensity=moderate, impact=high
+2025-12-27 21:29:31,758 - app.api.v1.programs - INFO - Generating weekly program...
+2025-12-27 21:29:31,758 - app.services.program_service - INFO - Filtered 83 exercises from 219 (equipment, injuries, impact, level)
+2025-12-27 21:29:31,758 - app.services.program_service - INFO - Generated program: 3 sessions/week, 9 unique exercises, 40min/session
+2025-12-27 21:29:31,771 - app.api.v1.programs - INFO - Program generated: 3 sessions, 9 unique exercises
+2025-12-27 21:29:31,773 - app.api.v1.programs - ERROR - Error generating program: name 'save' is not defined
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\programs.py", line 91, in generate_program
+    if save and profile_id:
+       ^^^^
+NameError: name 'save' is not defined
+2025-12-27 21:29:31,774 - app.main - INFO - POST /api/v1/programs/generate - 500 - 0.016s
+2025-12-27 21:29:34,872 - app.api.v1.programs - INFO - Computing strategy for: goal=muscle_gain, level=beginner, morphology=V
+2025-12-27 21:29:34,873 - app.services.strategy_service - INFO - Strategy computed: strength, intensity=moderate, impact=high, focus=0.0% cardio
+2025-12-27 21:29:34,873 - app.api.v1.programs - INFO - Strategy computed: strength, intensity=moderate, impact=high
+2025-12-27 21:29:34,875 - app.api.v1.programs - INFO - Generating weekly program...
+2025-12-27 21:29:34,875 - app.services.program_service - INFO - Filtered 143 exercises from 219 (equipment, injuries, impact, level)
+2025-12-27 21:29:34,882 - app.services.program_service - INFO - Generated program: 3 sessions/week, 9 unique exercises, 40min/session
+2025-12-27 21:29:34,883 - app.api.v1.programs - INFO - Program generated: 3 sessions, 9 unique exercises
+2025-12-27 21:29:34,884 - app.api.v1.programs - ERROR - Error generating program: name 'save' is not defined
+Traceback (most recent call last):
+  File "C:\Users\lafif\Downloads\bodyfit_ai_new\backend\app\api\v1\programs.py", line 91, in generate_program
+    if save and profile_id:
+       ^^^^
+NameError: name 'save' is not defined
+2025-12-27 21:29:34,885 - app.main - INFO - POST /api/v1/programs/generate - 500 - 0.013s
+2025-12-27 21:35:58,582 - app.utils.file_handler - INFO - Image sauvegardée: uploads\a7079522-3088-4175-befb-abd1066ffa73.png
+2025-12-27 21:35:58,845 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-27 21:35:58,845 - app.utils.file_handler - INFO - Fichier supprimé: uploads\a7079522-3088-4175-befb-abd1066ffa73.png
+2025-12-27 21:35:58,845 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 0.283s
+2025-12-27 21:36:21,492 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: None
+2025-12-27 21:36:21,497 - app.utils.file_handler - INFO - Image sauvegardée: uploads\6d144494-28bd-4d9f-b12c-6c47cf1eb9f4.png
+2025-12-27 21:36:21,826 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 21:36:21,826 - app.utils.file_handler - INFO - Image sauvegardée: uploads\3def1365-c024-4cb6-9365-adb34be5983e.jpg
+2025-12-27 21:36:22,276 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=125.9ms, total=125.9ms
+2025-12-27 21:36:22,280 - app.utils.file_handler - INFO - Fichier supprimé: uploads\3def1365-c024-4cb6-9365-adb34be5983e.jpg
+2025-12-27 21:36:22,282 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 21:36:22,283 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 21:36:22,283 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 21:36:22,283 - app.utils.file_handler - INFO - Fichier supprimé: uploads\6d144494-28bd-4d9f-b12c-6c47cf1eb9f4.png
+2025-12-27 21:36:22,292 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 0.830s
+2025-12-27 21:36:29,900 - app.core.logging - INFO - Logging configuré
+2025-12-27 21:36:32,201 - app.core.logging - INFO - Logging configuré
+2025-12-27 21:36:39,925 - app.services.exercise_service - INFO - Chargé 219 exercices depuis C:\Users\lafif\Downloads\bodyfit_ai_new\data-pipeline\data\enriched\exercises.json
+2025-12-27 21:36:39,925 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.006s
+2025-12-27 21:37:02,036 - app.api.v1.programs - INFO - Computing strategy for: goal=muscle_gain, level=beginner, morphology=V
+2025-12-27 21:37:02,036 - app.services.strategy_service - INFO - Strategy computed: strength, intensity=moderate, impact=high, focus=0.0% cardio
+2025-12-27 21:37:02,036 - app.api.v1.programs - INFO - Strategy computed: strength, intensity=moderate, impact=high
+2025-12-27 21:37:02,036 - app.api.v1.programs - INFO - Generating weekly program...
+2025-12-27 21:37:02,043 - app.services.program_service - INFO - Filtered 83 exercises from 219 (equipment, injuries, impact, level)
+2025-12-27 21:37:02,047 - app.services.program_service - INFO - Generated program: 3 sessions/week, 9 unique exercises, 40min/session
+2025-12-27 21:37:02,047 - app.api.v1.programs - INFO - Program generated: 3 sessions, 9 unique exercises
+2025-12-27 21:37:02,059 - app.main - INFO - POST /api/v1/programs/generate - 200 - 0.030s
+2025-12-27 21:46:32,188 - app.core.logging - INFO - Logging configuré
+2025-12-27 21:51:32,168 - app.core.logging - INFO - Logging configuré
+2025-12-27 21:51:33,146 - app.core.logging - INFO - Logging configuré
+2025-12-27 21:52:11,000 - app.services.exercise_service - INFO - Chargé 219 exercices depuis C:\Users\lafif\Downloads\bodyfit_ai_new\data-pipeline\data\enriched\exercises.json
+2025-12-27 21:52:11,000 - app.api.v1.exercises - ERROR - Erreur lors de la récupération des exercices : name 'enrich_exercise_with_media' is not defined
+2025-12-27 21:52:11,006 - app.main - INFO - GET /api/v1/exercises - 500 - 0.016s
+2025-12-27 21:52:25,448 - app.utils.file_handler - INFO - Image sauvegardée: uploads\921848c2-1916-42f0-8512-5fdb95121d46.png
+2025-12-27 21:52:27,325 - app.utils.mediapipe_loader - INFO - Initialisation MediaPipe Pose (singleton)
+2025-12-27 21:52:27,350 - app.utils.mediapipe_loader - INFO - MediaPipe Pose initialisé
+2025-12-27 21:52:27,808 - app.api.v1.analysis - INFO - Validation photo - status: ok, reasons: []
+2025-12-27 21:52:27,810 - app.utils.file_handler - INFO - Fichier supprimé: uploads\921848c2-1916-42f0-8512-5fdb95121d46.png
+2025-12-27 21:52:27,812 - app.main - INFO - POST /api/v1/analysis/validate-photo - 200 - 2.410s
+2025-12-27 21:52:47,817 - app.api.v1.exercises - ERROR - Erreur lors de la récupération des exercices : name 'enrich_exercise_with_media' is not defined
+2025-12-27 21:52:47,817 - app.main - INFO - GET /api/v1/exercises - 500 - 0.000s
+2025-12-27 21:52:48,882 - app.api.v1.analysis - INFO - Début analyse - height: 175.0cm, weight: 70.0kg, goal: muscle_gain
+2025-12-27 21:52:48,900 - app.utils.file_handler - INFO - Image sauvegardée: uploads\e04f2814-9ad5-4fd1-9cf1-3e0aaa2ad26c.png
+2025-12-27 21:52:49,217 - app.api.v1.analysis - INFO - Photo validée, procédure à l'analyse...
+2025-12-27 21:52:49,217 - app.utils.file_handler - INFO - Image sauvegardée: uploads\67c56f06-541a-4a23-a73e-2b73d1074fd5.jpg
+2025-12-27 21:52:52,015 - app.ml.morphology_loader - INFO - Loaded morphology model: 6 features, 5 classes
+2025-12-27 21:52:52,018 - app.ml.morphology_loader - INFO - MorphologyPredictor loaded successfully (cached)
+2025-12-27 21:52:52,170 - app.services.analysis_service - INFO - Analyse ML réussie: morphology=V, confidence=93.40% (high), timing: ratios=0.0ms, predict=151.1ms, total=2559.2ms
+2025-12-27 21:52:52,171 - app.utils.file_handler - INFO - Fichier supprimé: uploads\67c56f06-541a-4a23-a73e-2b73d1074fd5.jpg
+2025-12-27 21:52:52,171 - app.services.analysis_service - INFO - Analyse complète réussie: morphology=V, BMI=22.9 (normal)
+2025-12-27 21:52:52,173 - app.api.v1.analysis - INFO - Résultat analyse reçu - clés: ['measurements_cm', 'scale_cm_per_px', 'morphology', 'body_composition', 'insights']
+2025-12-27 21:52:52,173 - app.api.v1.analysis - INFO - Schéma Pydantic validé avec succès
+2025-12-27 21:52:52,174 - app.utils.file_handler - INFO - Fichier supprimé: uploads\e04f2814-9ad5-4fd1-9cf1-3e0aaa2ad26c.png
+2025-12-27 21:52:52,178 - app.main - INFO - POST /api/v1/analysis/analyze - 200 - 3.304s
+2025-12-27 21:53:01,921 - app.main - INFO - GET /api/v1/exercises - 200 - 0.003s
+2025-12-27 21:53:18,799 - app.main - INFO - GET /api/v1/exercises - 200 - 0.000s
+2025-12-27 21:56:35,208 - app.core.logging - INFO - Logging configuré
+2025-12-27 22:03:00,971 - app.main - INFO - GET /api/v1/health - 200 - 0.001s
+2025-12-27 22:03:03,495 - app.core.logging - INFO - Logging configuré
+2025-12-27 22:04:58,638 - app.services.exercise_service - INFO - Chargé 219 exercices depuis C:\Users\lafif\Downloads\bodyfit_ai_new\data-pipeline\data\enriched\exercises.json
+2025-12-27 22:04:58,645 - app.main - INFO - GET /api/v1/recommendations - 200 - 0.016s

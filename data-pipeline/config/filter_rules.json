@@ -1,0 +1,45 @@
+{
+  "target_total_min": 200,
+  "target_total_max": 300,
+
+  "allowed_equipment": [
+  "body weight",
+  "dumbbell",
+  "barbell",
+  "kettlebell",
+  "band",
+  "cable",
+  "machine",
+  "ez barbell",
+  "smith machine",
+  "assisted",
+  "medicine ball",
+  "stability ball",
+  "bosu ball",
+  "resistance band",
+  "rope"
+]
+,
+
+  "exclude_name_keywords": [
+    "behind neck",
+    "jerk",
+    "snatch"
+  ],
+
+  "max_per_target": 14,
+  "max_per_target_equipment": 7,
+
+  "quotas": { "core": 65, "cardio": 55, "upper": 140, "lower": 140 }
+,
+
+  "priority_equipment_order": [
+    "body weight",
+    "dumbbell",
+    "band",
+    "kettlebell",
+    "barbell",
+    "cable",
+    "machine"
+  ]
+}

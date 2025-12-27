@@ -1,0 +1,42 @@
+# BodyFit AI Backend - Dépendances
+# Version: 1.0.0
+
+# ===== Core Framework =====
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# ===== ML & Computer Vision =====
+# IMPORTANT: MediaPipe 0.10.31 nécessite Python 3.11 (ou 3.10) sur Windows
+# Python 3.12 n'est PAS supporté - voir SETUP_ENVIRONMENT.md
+opencv-python==4.8.1.78
+mediapipe==0.10.9  # Version avec API 'solutions' (0.10.31+ utilise nouvelle API 'tasks')
+numpy>=1.24.0,<2.0.0  # Compatible Python 3.11
+
+# ===== ML Model Dependencies =====
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# ===== File Handling =====
+python-multipart==0.0.6
+Pillow==10.2.0
+
+# ===== Utilities =====
+python-dotenv==1.0.0
+aiofiles==23.2.1
+
+# ===== Security (optionnel pour MVP) =====
+# python-jose[cryptography]==3.3.0  # Pour JWT (si auth ajoutée)
+# passlib[bcrypt]==1.7.4             # Pour hash passwords (si auth)
+
+# ===== Rate Limiting (optionnel) =====
+# slowapi==0.1.9                     # Pour rate limiting
+
+# ===== Testing =====
+requests==2.31.0  # Pour tests d'intégration
+pytest>=9.0.0
+pytest-asyncio>=1.3.0
+# httpx==0.25.0  # Optionnel pour tests async HTTP
+

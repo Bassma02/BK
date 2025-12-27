@@ -184,23 +184,17 @@ if __name__ == "__main__":
     if measurements_cm is None:
         sys.exit(0)
 
-    ratio = measurements_cm["ShoulderWidth"] / measurements_cm["Hips"] if measurements_cm["Hips"] != 0 else None
+    # ✅ Utilisation du moteur de règles déterministe (pas de ML)
+    from models.morphology_classifier.morphology_rules import detect_morphology
 
-    from models.morphology_classifier.predict import predict_from_measurements
-
-    morphology = predict_from_measurements(
-        shoulders=measurements_cm["ShoulderWidth"],
-        hips=measurements_cm["Hips"],
-        waist=measurements_cm["Waist"],
-        arm_length=measurements_cm["ArmLength"],
-        leg_length=measurements_cm["LegLength"]
-    )
+    morphology_result = detect_morphology(measurements_cm)
 
     output = {
         "measurements_cm": {k: round(v, 2) for k, v in measurements_cm.items() if k != "scale_cm_per_px"},
         "scale_cm_per_px": round(measurements_cm["scale_cm_per_px"], 5),
-        "ratio_shoulder_hips": round(ratio, 2) if ratio else None,
-        "morphology": morphology
+        "morphology": morphology_result["morphology"],
+        "ratios": morphology_result["ratios"],
+        "confidence": morphology_result["confidence"]
     }
 
     print("\n=== RESULTAT FINAL ===")

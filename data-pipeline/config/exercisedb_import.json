@@ -1,0 +1,18 @@
+{
+  "provider": "ExerciseDB (RapidAPI)",
+  "base_url": "https://exercisedb.p.rapidapi.com",
+  "endpoints": {
+    "exercises": "/exercises",
+    "image": "/image"
+  },
+  "rapidapi": {
+    "key": "PASTE_YOUR_RAPIDAPI_KEY_HERE",
+    "host": "exercisedb.p.rapidapi.com"
+  },
+  "pagination": {
+    "limit": 10,
+    "start_offset": 0,
+    "max_pages": 2000
+  },
+  "throttle_ms": 150
+}

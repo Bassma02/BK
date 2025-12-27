@@ -1,0 +1,57 @@
+{
+  "keyword_rules": {
+    "movement_pattern": [
+      { "if_any": ["squat"], "set": "squat" },
+      { "if_any": ["deadlift", "romanian"], "set": "hinge" },
+      { "if_any": ["lunge", "split squat", "step up"], "set": "lunge" },
+
+      { "if_any": ["bench press", "push up"], "set": "push_horizontal" },
+      { "if_any": ["overhead", "shoulder press"], "set": "push_vertical" },
+
+      { "if_any": ["row"], "set": "pull_horizontal" },
+      { "if_any": ["pull up", "pulldown", "chin up"], "set": "pull_vertical" },
+
+      { "if_any": ["plank", "dead bug", "crunch", "sit up"], "set": "core" },
+
+      { "if_any": ["burpee", "jumping", "mountain climber", "run", "sprint", "high knees"], "set": "cardio_conditioning" }
+    ],
+    "impact": [
+      { "if_any": ["jump", "plyo", "burpee"], "set": "high" }
+    ],
+    "difficulty_score": [
+      { "if_any": ["pistol", "handstand", "muscle up"], "add": 3 },
+      { "if_any": ["single leg", "one arm"], "add": 2 },
+      { "if_any": ["jump", "plyo"], "add": 2 },
+      { "if_any": ["barbell"], "add": 1 },
+      { "if_any": ["assisted", "machine"], "add": -1 }
+    ]
+  },
+
+  "bodypart_fallback_pattern": {
+    "chest": "push_horizontal",
+    "shoulders": "push_vertical",
+    "back": "pull_horizontal",
+    "upper arms": "pull_horizontal",
+    "lower arms": "pull_horizontal",
+
+    "upper legs": "squat",
+    "lower legs": "lunge",
+    "hips": "hinge",
+
+    "waist": "core",
+    "cardio": "cardio_conditioning"
+  },
+
+  "joint_load_rules": [
+    { "pattern_in": ["squat", "lunge"], "set": { "knee": "high", "back": "med", "shoulder": "low" } },
+    { "pattern_in": ["hinge"], "set": { "knee": "med", "back": "high", "shoulder": "low" } },
+
+    { "pattern_in": ["push_vertical"], "set": { "knee": "low", "back": "low", "shoulder": "high" } },
+    { "pattern_in": ["push_horizontal"], "set": { "knee": "low", "back": "med", "shoulder": "med" } },
+
+    { "pattern_in": ["pull_horizontal", "pull_vertical"], "set": { "knee": "low", "back": "med", "shoulder": "med" } },
+
+    { "pattern_in": ["core"], "set": { "knee": "low", "back": "med", "shoulder": "low" } },
+    { "pattern_in": ["cardio_conditioning"], "set": { "knee": "high", "back": "med", "shoulder": "low" } }
+  ]
+}

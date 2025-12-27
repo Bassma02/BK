@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BodyFit AI - Quick Test</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>BodyFit AI Backend Test</h1>
+        
+        <!-- Health Check -->
+        <section class="section">
+            <h2>Health Check</h2>
+            <button id="healthBtn" class="btn btn-primary">Check Health</button>
+            <div id="healthResult" class="result"></div>
+        </section>
+
+        <!-- File Upload -->
+        <section class="section">
+            <h2>Photo Upload</h2>
+            <input type="file" id="fileInput" accept="image/*" class="file-input">
+            <div id="fileInfo" class="file-info"></div>
+        </section>
+
+        <!-- Validate Photo -->
+        <section class="section">
+            <h2>Validate Photo</h2>
+            <div class="form-group">
+                <label for="validateHeight">Height (cm) - Optional:</label>
+                <input type="number" id="validateHeight" class="form-input" placeholder="175.0" step="0.1">
+            </div>
+            <button id="validateBtn" class="btn btn-secondary" disabled>Validate Photo</button>
+            <div id="validateResult" class="result"></div>
+        </section>
+
+        <!-- Analyze -->
+        <section class="section">
+            <h2>Analyze</h2>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="heightCm">Height (cm) *</label>
+                    <input type="number" id="heightCm" class="form-input" placeholder="175.0" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="weightKg">Weight (kg) *</label>
+                    <input type="number" id="weightKg" class="form-input" placeholder="70.0" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="age">Age (optional)</label>
+                    <input type="number" id="age" class="form-input" placeholder="30" min="1" max="120">
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender (optional)</label>
+                    <select id="gender" class="form-input">
+                        <option value="">-- Select --</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="goal">Goal (optional)</label>
+                    <select id="goal" class="form-input">
+                        <option value="">-- Select --</option>
+                        <option value="weight_loss">Weight Loss</option>
+                        <option value="muscle_gain">Muscle Gain</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="endurance">Endurance</option>
+                    </select>
+                </div>
+            </div>
+            <button id="analyzeBtn" class="btn btn-secondary" disabled>Analyze</button>
+            <div id="analyzeResult" class="result"></div>
+        </section>
+
+        <!-- Test Exercises Endpoint -->
+        <section class="section">
+            <h2>Test Exercises (with mediaUrl)</h2>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="exLimit">Limit</label>
+                    <input type="number" id="exLimit" class="form-input" value="5" min="1" max="20">
+                </div>
+                <div class="form-group">
+                    <label for="exTarget">Target (optional)</label>
+                    <select id="exTarget" class="form-input">
+                        <option value="">-- All --</option>
+                        <option value="abs">Abs</option>
+                        <option value="quads">Quads</option>
+                        <option value="hamstrings">Hamstrings</option>
+                        <option value="glutes">Glutes</option>
+                        <option value="calves">Calves</option>
+                        <option value="chest">Chest</option>
+                        <option value="pectorals">Pectorals</option>
+                        <option value="delts">Delts</option>
+                        <option value="biceps">Biceps</option>
+                        <option value="triceps">Triceps</option>
+                        <option value="lats">Lats</option>
+                        <option value="back">Back</option>
+                    </select>
+                    <small style="color: #666; font-size: 0.85em;">Ou laisser vide pour tous les exercices</small>
+                </div>
+            </div>
+            <button id="testExercisesBtn" class="btn btn-secondary">Get Exercises</button>
+            <div id="exercisesResult" class="result"></div>
+        </section>
+
+        <!-- Recommendations -->
+        <section class="section">
+            <h2>Exercise Recommendations</h2>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="recMorphology">Morphology *</label>
+                    <select id="recMorphology" class="form-input" required>
+                        <option value="">-- Select --</option>
+                        <option value="V">V (Inverted Triangle)</option>
+                        <option value="A">A (Pear/Triangle)</option>
+                        <option value="H">H (Rectangle)</option>
+                        <option value="X">X (Hourglass)</option>
+                        <option value="O">O (Apple/Oval)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="recGoal">Goal</label>
+                    <select id="recGoal" class="form-input">
+                        <option value="">-- Select --</option>
+                        <option value="weight_loss">Weight Loss</option>
+                        <option value="muscle_gain">Muscle Gain</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="endurance">Endurance</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="recLevel">Fitness Level</label>
+                    <select id="recLevel" class="form-input">
+                        <option value="">-- Select --</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="recEquipment">Equipment</label>
+                    <input type="text" id="recEquipment" class="form-input" placeholder="body weight, dumbbells">
+                </div>
+                <div class="form-group">
+                    <label for="recLimit">Limit</label>
+                    <input type="number" id="recLimit" class="form-input" value="10" min="1" max="50">
+                </div>
+            </div>
+            <button id="recommendBtn" class="btn btn-secondary">Get Recommendations</button>
+            <button id="autoFillRecBtn" class="btn btn-link" style="display:none;">Auto-fill from Analyze</button>
+            <div id="recommendResult" class="result"></div>
+        </section>
+
+        <!-- Program Generation -->
+        <section class="section">
+            <h2>Generate Workout Program</h2>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="progSex">Sex *</label>
+                    <select id="progSex" class="form-input" required>
+                        <option value="">-- Select --</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="progAge">Age *</label>
+                    <input type="number" id="progAge" class="form-input" placeholder="30" min="1" max="120" required>
+                </div>
+                <div class="form-group">
+                    <label for="progHeight">Height (cm) *</label>
+                    <input type="number" id="progHeight" class="form-input" placeholder="175.0" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="progWeight">Weight (kg) *</label>
+                    <input type="number" id="progWeight" class="form-input" placeholder="70.0" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="progFitnessLevel">Fitness Level *</label>
+                    <select id="progFitnessLevel" class="form-input" required>
+                        <option value="">-- Select --</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="progMainGoal">Main Goal *</label>
+                    <select id="progMainGoal" class="form-input" required>
+                        <option value="">-- Select --</option>
+                        <option value="fat_loss">Fat Loss</option>
+                        <option value="muscle_gain">Muscle Gain</option>
+                        <option value="health">Health</option>
+                        <option value="return_to_sport">Return to Sport</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="progMorphology">Morphology *</label>
+                    <select id="progMorphology" class="form-input" required>
+                        <option value="">-- Select --</option>
+                        <option value="V">V (Inverted Triangle)</option>
+                        <option value="A">A (Pear/Triangle)</option>
+                        <option value="H">H (Rectangle)</option>
+                        <option value="X">X (Hourglass)</option>
+                        <option value="O">O (Apple/Oval)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="progSessionsPerWeek">Sessions/Week *</label>
+                    <input type="number" id="progSessionsPerWeek" class="form-input" value="3" min="2" max="6" required>
+                </div>
+                <div class="form-group">
+                    <label for="progMinutesPerSession">Minutes/Session *</label>
+                    <input type="number" id="progMinutesPerSession" class="form-input" value="40" min="20" max="90" required>
+                </div>
+                <div class="form-group">
+                    <label for="progEquipment">Equipment *</label>
+                    <select id="progEquipment" class="form-input" required>
+                        <option value="">-- Select --</option>
+                        <option value="none">None</option>
+                        <option value="bodyweight">Body Weight</option>
+                        <option value="dumbbells">Dumbbells</option>
+                        <option value="gym">Gym</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="progInjuries">Injuries (comma-separated)</label>
+                    <input type="text" id="progInjuries" class="form-input" placeholder="knees, back">
+                </div>
+            </div>
+            <button id="generateProgramBtn" class="btn btn-secondary">Generate Program</button>
+            <button id="autoFillProgBtn" class="btn btn-link" style="display:none;">Auto-fill from Analyze</button>
+            <div id="programResult" class="result"></div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

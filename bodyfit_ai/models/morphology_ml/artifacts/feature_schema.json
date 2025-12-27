@@ -1,0 +1,19 @@
+{
+  "feature_names": [
+    "shoulder_to_hip_ratio",
+    "waist_to_hip_ratio",
+    "leg_to_height_ratio",
+    "belly_to_waist_ratio",
+    "age",
+    "gender"
+  ],
+  "feature_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "n_features": 6
+}
